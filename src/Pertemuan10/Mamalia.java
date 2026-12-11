@@ -1,3 +1,4 @@
+package pertemuan10;
 
 public class Mamalia extends Hewan {
 

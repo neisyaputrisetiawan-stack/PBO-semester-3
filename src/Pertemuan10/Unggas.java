@@ -1,3 +1,4 @@
+package pertemuan10;
 
 public class Unggas extends Hewan {
 
